@@ -1,0 +1,6 @@
+{
+  "name": "VENNIFY Studio",
+  "description": "An interactive Venn Diagram creative studio helping secondary school English students compare, contrast, organize ideas, and write summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
